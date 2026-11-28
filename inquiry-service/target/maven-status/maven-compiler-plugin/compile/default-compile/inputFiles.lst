@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\client\PropertyServiceClient.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\client\VisitServiceClient.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\controller\InquiryController.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\InquiryReplyRequest.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\InquiryRequest.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\InquiryResponse.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\InquiryStatusUpdateDto.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\PropertyDto.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\VisitRequestDto.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\dto\VisitResponseDto.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\InquiryServiceApplication.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\model\Inquiry.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\model\InquiryStatus.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\repository\InquiryRepository.java
+C:\Users\Admin\OneDrive\Desktop\chandu\inquiry-service\src\main\java\com\primehaven\inquiry\service\InquiryService.java

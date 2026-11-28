@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.primehaven.visit.controller.VisitControllerTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.835 s -- in com.primehaven.visit.controller.VisitControllerTest

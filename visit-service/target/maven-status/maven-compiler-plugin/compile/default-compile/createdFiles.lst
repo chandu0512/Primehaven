@@ -1,0 +1,11 @@
+com\primehaven\visit\client\PropertyServiceClient.class
+com\primehaven\visit\model\Visit.class
+com\primehaven\visit\controller\VisitController.class
+com\primehaven\visit\model\VisitStatus.class
+com\primehaven\visit\dto\PropertyDto.class
+com\primehaven\visit\dto\VisitResponse.class
+com\primehaven\visit\dto\VisitStatusUpdateDto.class
+com\primehaven\visit\repository\VisitRepository.class
+com\primehaven\visit\service\VisitService.class
+com\primehaven\visit\dto\VisitRequest.class
+com\primehaven\visit\VisitServiceApplication.class

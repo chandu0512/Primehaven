@@ -1,0 +1,15 @@
+com\primehaven\inquiry\dto\InquiryResponse.class
+com\primehaven\inquiry\repository\InquiryRepository.class
+com\primehaven\inquiry\client\PropertyServiceClient.class
+com\primehaven\inquiry\dto\PropertyDto.class
+com\primehaven\inquiry\InquiryServiceApplication.class
+com\primehaven\inquiry\dto\InquiryRequest.class
+com\primehaven\inquiry\dto\InquiryReplyRequest.class
+com\primehaven\inquiry\model\Inquiry.class
+com\primehaven\inquiry\dto\VisitResponseDto.class
+com\primehaven\inquiry\service\InquiryService.class
+com\primehaven\inquiry\client\VisitServiceClient.class
+com\primehaven\inquiry\controller\InquiryController.class
+com\primehaven\inquiry\dto\VisitRequestDto.class
+com\primehaven\inquiry\model\InquiryStatus.class
+com\primehaven\inquiry\dto\InquiryStatusUpdateDto.class

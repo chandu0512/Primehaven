@@ -1,0 +1,14 @@
+com\primehaven\property\config\PropertyDataInitializer.class
+com\primehaven\property\repository\PropertyRepository.class
+com\primehaven\property\service\PropertyService.class
+com\primehaven\property\controller\PropertyController.class
+com\primehaven\property\client\VisitServiceClient.class
+com\primehaven\property\dto\VisitSummaryDto.class
+com\primehaven\property\dto\PropertyRequest.class
+com\primehaven\property\dto\PropertyStatusUpdateDto.class
+com\primehaven\property\model\Property.class
+com\primehaven\property\model\PropertyStatus.class
+com\primehaven\property\model\ListingType.class
+com\primehaven\property\dto\PropertyResponse.class
+com\primehaven\property\model\PropertyType.class
+com\primehaven\property\PropertyServiceApplication.class

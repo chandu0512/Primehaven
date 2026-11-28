@@ -1,0 +1,4 @@
+com\primehaven\gateway\ApiGatewayApplication.class
+com\primehaven\gateway\util\JwtUtils.class
+com\primehaven\gateway\filter\JwtAuthenticationFilter.class
+com\primehaven\gateway\config\CorsConfig.class
